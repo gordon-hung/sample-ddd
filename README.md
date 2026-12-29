@@ -1,6 +1,6 @@
-# ghlearning-ddd-sample
+# sample-ddd
 
-[![.NET](https://github.com/gordon-hung/ghlearning-ddd-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-ddd-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-ddd-sample) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-ddd-sample/graph/badge.svg?token=QyVN42dffl)](https://codecov.io/github/gordon-hung/ghlearning-ddd-sample)
+[![.NET](https://github.com/gordon-hung/sample-ddd/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-ddd/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-ddd) [![codecov](https://codecov.io/github/gordon-hung/sample-ddd/graph/badge.svg?token=QyVN42dffl)](https://codecov.io/github/gordon-hung/sample-ddd)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -32,11 +32,11 @@ This project uses an **announcement management system** as its example, implemen
 ## Project structure
 
 ```
-src/GHLearning.DomainDrivenDesignSample.Domain          core domain model, value objects, domain events
-src/GHLearning.DomainDrivenDesignSample.Application     commands, queries, application logic
-src/GHLearning.DomainDrivenDesignSample.Infrastructure  MongoDB, RabbitMQ, Redis and other integrations
-src/GHLearning.DomainDrivenDesignSample.SharedKernel    shared building blocks
-src/GHLearning.DomainDrivenDesignSample.WebApi          RESTful API
+src/SampleDomainDrivenDesign.Domain          core domain model, value objects, domain events
+src/SampleDomainDrivenDesign.Application     commands, queries, application logic
+src/SampleDomainDrivenDesign.Infrastructure  MongoDB, RabbitMQ, Redis and other integrations
+src/SampleDomainDrivenDesign.SharedKernel    shared building blocks
+src/SampleDomainDrivenDesign.WebApi          RESTful API
 tests/                                                application and integration tests
 ```
 
@@ -62,7 +62,7 @@ tests/                                                application and integratio
 dotnet restore
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.DomainDrivenDesignSample.WebApi
+dotnet run --project src/SampleDomainDrivenDesign.WebApi
 ```
 
 ## Learning goals

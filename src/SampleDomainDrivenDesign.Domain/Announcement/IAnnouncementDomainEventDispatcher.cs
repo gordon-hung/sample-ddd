@@ -1,0 +1,5 @@
+﻿using SampleDomainDrivenDesign.Domain.SeedWork;
+
+namespace SampleDomainDrivenDesign.Domain.Announcement;
+
+public interface IAnnouncementDomainEventDispatcher : IDomainEventDispatcher;

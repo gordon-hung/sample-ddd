@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-ddd-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-ddd**.
 
 ## Read the README first
 
@@ -15,18 +15,18 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-ddd-sample`
-- Solution: `GHLearning.DomainDrivenDesignSample.sln`
+- GitHub: `gordon-hung/sample-ddd`
+- Solution: `SampleDomainDrivenDesign.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
-- Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
+- Root namespace: `SampleDomainDrivenDesign.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.DomainDrivenDesignSample.Application/GHLearning.DomainDrivenDesignSample.Application.csproj` (library/app)
-  - `src/GHLearning.DomainDrivenDesignSample.Domain/GHLearning.DomainDrivenDesignSample.Domain.csproj` (library/app)
-  - `src/GHLearning.DomainDrivenDesignSample.Infrastructure/GHLearning.DomainDrivenDesignSample.Infrastructure.csproj` (library/app)
-  - `src/GHLearning.DomainDrivenDesignSample.SharedKernel/GHLearning.DomainDrivenDesignSample.SharedKernel.csproj` (library/app)
-  - `src/GHLearning.DomainDrivenDesignSample.WebApi/GHLearning.DomainDrivenDesignSample.WebApi.csproj` (web)
-  - `tests/GHLearning.DomainDrivenDesignSample.ApplicationTests/GHLearning.DomainDrivenDesignSample.ApplicationTests.csproj` (tests)
-  - `tests/GHLearning.DomainDrivenDesignSample.IntegrationTests/GHLearning.DomainDrivenDesignSample.IntegrationTests.csproj` (tests)
+  - `src/SampleDomainDrivenDesign.Application/SampleDomainDrivenDesign.Application.csproj` (library/app)
+  - `src/SampleDomainDrivenDesign.Domain/SampleDomainDrivenDesign.Domain.csproj` (library/app)
+  - `src/SampleDomainDrivenDesign.Infrastructure/SampleDomainDrivenDesign.Infrastructure.csproj` (library/app)
+  - `src/SampleDomainDrivenDesign.SharedKernel/SampleDomainDrivenDesign.SharedKernel.csproj` (library/app)
+  - `src/SampleDomainDrivenDesign.WebApi/SampleDomainDrivenDesign.WebApi.csproj` (web)
+  - `tests/SampleDomainDrivenDesign.ApplicationTests/SampleDomainDrivenDesign.ApplicationTests.csproj` (tests)
+  - `tests/SampleDomainDrivenDesign.IntegrationTests/SampleDomainDrivenDesign.IntegrationTests.csproj` (tests)
 
 ## Build and test
 
