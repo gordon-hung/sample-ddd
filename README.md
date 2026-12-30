@@ -1,6 +1,6 @@
 # sample-ddd
 
-[![.NET](https://github.com/gordon-hung/sample-ddd/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-ddd/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-ddd) [![codecov](https://codecov.io/github/gordon-hung/sample-ddd/graph/badge.svg?token=QyVN42dffl)](https://codecov.io/github/gordon-hung/sample-ddd)
+[![.NET](https://github.com/gordon-hung/sample-ddd/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-ddd/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-ddd) [![codecov](https://codecov.io/github/gordon-hung/sample-ddd/graph/badge.svg?token=QyVN42dffl)](https://codecov.io/github/gordon-hung/sample-ddd)
 
 **English** | [繁體中文](README.zh-TW.md)
 
