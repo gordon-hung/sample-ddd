@@ -10,13 +10,13 @@ public class AnnouncementTable
 	public Guid Id { get; set; }
 
 	[BsonElement("title")]
-	public string Title { get; set; }
+	public required string Title { get; set; }
 
 	[BsonElement("content")]
-	public string Content { get; set; }
+	public required string Content { get; set; }
 
 	[BsonElement("status")]
-	public string Status { get; set; }
+	public required string Status { get; set; }
 
 	[BsonElement("publish_at")]
 	public DateTime PublishAt { get; set; }

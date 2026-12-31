@@ -14,7 +14,7 @@ public class AnnouncementLogTable
 	public Guid AnnouncementId { get; set; }
 
 	[BsonElement("status")]
-	public string Status { get; set; }
+	public required string Status { get; set; }
 
 	[BsonElement("log_at")]
 	public DateTime LogdAt { get; set; }

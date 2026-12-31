@@ -1,8 +1,10 @@
-﻿namespace SampleDomainDrivenDesign.WebApi.Controllers.Announcement.ViewModels;
+﻿using System.Text.Json.Serialization;
+
+namespace SampleDomainDrivenDesign.WebApi.Controllers.Announcement.ViewModels;
 
 public record AnnouncementCreateViewModel(
 	string Title,
 	string Content,
-	DateTimeOffset PublishAt,
+	[property: JsonRequired] DateTimeOffset PublishAt,
 	DateTimeOffset? ExpireAt,
-	bool IsDraft);
+	[property: JsonRequired] bool IsDraft);
