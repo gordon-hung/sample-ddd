@@ -44,7 +44,7 @@ public class AnnouncementStatusTests
 	{
 		var draft = AnnouncementStatus.Draft;
 
-		Assert.Equal(5, Enumeration.GetAll(typeof(AnnouncementStatus)).Count());
+		Assert.Equal(5, Enumeration.GetAll<AnnouncementStatus>().Count());
 		Assert.True(draft.Equals(AnnouncementStatus.FromId(1)));
 		Assert.Equal(draft.GetHashCode(), AnnouncementStatus.FromId(1).GetHashCode());
 		Assert.False(draft.Equals(AnnouncementStatus.Pending));
