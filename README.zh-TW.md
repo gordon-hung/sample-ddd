@@ -1,6 +1,6 @@
 # sample-ddd
 
-[![.NET](https://github.com/gordon-hung/sample-ddd/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-ddd/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-ddd) [![codecov](https://codecov.io/github/gordon-hung/sample-ddd/graph/badge.svg?token=QyVN42dffl)](https://codecov.io/github/gordon-hung/sample-ddd) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-ddd&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-ddd)
+[![.NET](https://github.com/gordon-hung/sample-ddd/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-ddd/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-ddd) [![codecov](https://codecov.io/github/gordon-hung/sample-ddd/graph/badge.svg?token=QyVN42dffl)](https://codecov.io/github/gordon-hung/sample-ddd) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-ddd&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-ddd) [![OSV-Scanner](https://github.com/gordon-hung/sample-ddd/actions/workflows/osv-scanner.yml/badge.svg)](https://github.com/gordon-hung/sample-ddd/actions/workflows/osv-scanner.yml)
 
 [English](README.md) | **繁體中文**
 
